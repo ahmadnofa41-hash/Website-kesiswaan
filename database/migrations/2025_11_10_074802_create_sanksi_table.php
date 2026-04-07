@@ -11,11 +11,11 @@ return new class extends Migration
         Schema::create('sanksi', function (Blueprint $table) {
             $table->id();
             $table->foreignId('pelanggaran_id')->constrained('pelanggaran');
-            $table->string('jenis_sanksi', 100)->nullable();
-            $table->text('deskripsi')->nullable();
+            $table->foreignId('jenis_sanksi_id')->nullable()->constrained('jenis_sanksi');
             $table->date('tanggal_mulai')->nullable();
             $table->date('tanggal_selesai')->nullable();
-            $table->boolean('status', 50)->default('0');
+            $table->enum('status', ['direncanakan', 'berjalan', 'selesai', 'ditunda', 'dibatalkan'])->default('direncanakan');
+            $table->text('catatan')->nullable();
             $table->timestamps();
         });
     }

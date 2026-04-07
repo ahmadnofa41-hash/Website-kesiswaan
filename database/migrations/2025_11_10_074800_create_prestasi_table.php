@@ -11,12 +11,13 @@ return new class extends Migration
         Schema::create('prestasi', function (Blueprint $table) {
             $table->id();
             $table->foreignId('siswa_id')->constrained('siswa');
-            $table->foreignId('kesiswaan_id')->nullable()->constrained('users');
+            $table->foreignId('guru_id')->nullable()->constrained('users');
             $table->foreignId('jenis_prestasi_id')->nullable()->constrained('jenis_prestasi');
             $table->foreignId('tahun_ajaran_id')->nullable()->constrained('tahun_ajaran');
+            $table->date('tanggal_prestasi')->nullable();
             $table->integer('poin');
             $table->text('keterangan')->nullable();
-            $table->boolean('status_verifikasi', 50)->default(false);
+            $table->boolean('terverifikasi')->default(false);
             $table->timestamps();
         });
     }

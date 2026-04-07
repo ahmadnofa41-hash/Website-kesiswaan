@@ -9,19 +9,11 @@ return new class extends Migration
 {
     public function up(): void
     {
-        // Update existing status to new values
-        DB::table('sanksi')->whereNull('status')->orWhere('status', '')->update(['status' => 'direncanakan']);
-        
-        // Modify column to have new status options
-        Schema::table('sanksi', function (Blueprint $table) {
-            $table->enum('status', ['direncanakan', 'berjalan', 'selesai', 'ditunda', 'dibatalkan'])->default('direncanakan')->change();
-        });
+        // Already handled in create_sanksi_table migration
     }
 
     public function down(): void
     {
-        Schema::table('sanksi', function (Blueprint $table) {
-            $table->string('status')->nullable()->change();
-        });
+        // Already handled in create_sanksi_table migration
     }
 };

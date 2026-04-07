@@ -1,30 +1,24 @@
-            <div id="layoutSidenav_nav">
-                <nav class="sb-sidenav accordion sb-sidenav-dark" id="sidenavAccordion">
-                    <div class="sb-sidenav-menu">
-                        <div class="nav">
-                            <div class="sb-sidenav-menu-heading">Core</div>
-                            <a class="nav-link" href="/dashboard">
-                                <div class="sb-nav-link-icon"><i class="fas fa-tachometer-alt"></i></div>
-                                Dashboard
-                            </a>
+            
+                            <div class="text-xs font-bold leading-6 text-slate-400 px-2 uppercase tracking-wider mt-4 mb-2">Core</div>
+                            <a href="/dashboard" class="group flex w-full items-center gap-x-3 rounded-lg p-2.5 text-sm font-semibold leading-6 text-slate-300 hover:bg-slate-800 hover:text-white transition-all">
+    <i class="fas fa-tachometer-alt text-lg text-slate-400 group-hover:text-indigo-400 w-6 text-center origin-center"></i>
+    <span>Dashboard</span>
+</a>
 
-                            <div class="sb-sidenav-menu-heading">Data Management</div>
-                            <a class="nav-link" href="{{ route('siswa.pelaksanaan-sanksi.index') }}">
-                                <div class="sb-nav-link-icon"><i class="fas fa-tasks"></i></div>
-                                Pelaksanaan Sanksi
-                            </a>
+                            <div class="text-xs font-bold leading-6 text-slate-400 px-2 uppercase tracking-wider mt-4 mb-2">Data Management</div>
+                            <a href="{{ route('siswa.pelaksanaan-sanksi.index') }}" class="group flex w-full items-center gap-x-3 rounded-lg p-2.5 text-sm font-semibold leading-6 text-slate-300 hover:bg-slate-800 hover:text-white transition-all">
+    <i class="fas fa-tasks text-lg text-slate-400 group-hover:text-indigo-400 w-6 text-center origin-center"></i>
+    <span>Pelaksanaan Sanksi</span>
+</a>
 
-                            <div class="sb-sidenav-menu-heading">Reports</div>
-                            <a class="nav-link" href="{{ route('siswa.notifications.index') }}">
-                                <div class="sb-nav-link-icon"><i class="fas fa-bell"></i></div>
-                                Notifikasi
-                            </a>
-                            <a class="nav-link" href="/siswa/export">
-                                <div class="sb-nav-link-icon"><i class="fas fa-download"></i></div>
-                                Export Laporan
-                            </a>
+                            <div class="text-xs font-bold leading-6 text-slate-400 px-2 uppercase tracking-wider mt-4 mb-2">Reports</div>
+                            <a href="{{ route('siswa.notifications.index') }}" class="group flex w-full items-center gap-x-3 rounded-lg p-2.5 text-sm font-semibold leading-6 text-slate-300 hover:bg-slate-800 hover:text-white transition-all">
+    <i class="fas fa-bell text-lg text-slate-400 group-hover:text-indigo-400 w-6 text-center origin-center"></i>
+    <span>Notifikasi</span>
+</a>
+                            <a href="/siswa/export" class="group flex w-full items-center gap-x-3 rounded-lg p-2.5 text-sm font-semibold leading-6 text-slate-300 hover:bg-slate-800 hover:text-white transition-all">
+    <i class="fas fa-download text-lg text-slate-400 group-hover:text-indigo-400 w-6 text-center origin-center"></i>
+    <span>Export Laporan</span>
+</a>
                             
-                        </div>
-                    </div>
-                </nav>
-            </div>
+                        

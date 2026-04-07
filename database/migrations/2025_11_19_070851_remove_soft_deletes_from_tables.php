@@ -8,21 +8,13 @@ return new class extends Migration
 {
     public function up(): void
     {
-        Schema::table('pelanggaran', function (Blueprint $table) {
-            $table->dropSoftDeletes();
-        });
-        
-        Schema::table('prestasi', function (Blueprint $table) {
-            $table->dropSoftDeletes();
-        });
-        
-        Schema::table('sanksi', function (Blueprint $table) {
-            $table->dropSoftDeletes();
-        });
-        
-        Schema::table('pelaksanaan_sanksi', function (Blueprint $table) {
-            $table->dropSoftDeletes();
-        });
+        foreach (['pelanggaran', 'prestasi', 'sanksi', 'pelaksanaan_sanksi'] as $tabel) {
+            if (Schema::hasColumn($tabel, 'deleted_at')) {
+                Schema::table($tabel, function (Blueprint $table) {
+                    $table->dropSoftDeletes();
+                });
+            }
+        }
     }
 
     public function down(): void

@@ -8,15 +8,11 @@ return new class extends Migration
 {
     public function up(): void
     {
-        Schema::table('pelaksanaan_sanksi', function (Blueprint $table) {
-            $table->dropColumn('tanggal_pelaksanaan');
-        });
+        // Already handled in create_pelaksanaan_sanksi_table migration
     }
 
     public function down(): void
     {
-        Schema::table('pelaksanaan_sanksi', function (Blueprint $table) {
-            $table->date('tanggal_pelaksanaan')->nullable();
-        });
+        // Already handled in create_pelaksanaan_sanksi_table migration
     }
 };

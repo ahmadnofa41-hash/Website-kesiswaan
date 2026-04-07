@@ -14,6 +14,7 @@ return new class extends Migration
             $table->foreignId('guru_id')->nullable()->constrained('users');
             $table->foreignId('jenis_pelanggaran_id')->constrained('jenis_pelanggaran');
             $table->foreignId('tahun_ajaran_id')->constrained('tahun_ajaran');
+            $table->date('tanggal_pelanggaran')->nullable();
             $table->integer('poin');
             $table->text('keterangan')->nullable();
             $table->boolean('terverifikasi')->default(false);

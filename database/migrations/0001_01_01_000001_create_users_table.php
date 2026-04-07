@@ -14,6 +14,8 @@ return new class extends Migration
         Schema::create('users', function (Blueprint $table) {
             $table->id();
             $table->foreignId('guru_id')->nullable()->constrained('guru');
+            $table->unsignedBigInteger('siswa_id')->nullable();
+            $table->unsignedBigInteger('ortu_id')->nullable();
             $table->string('username', 100);
             $table->string('password', 255);
             $table->enum('level', ['admin', 'guru', 'kepsek', 'siswa', 'ortu', 'bk', 'wali_kelas', 'kesiswaan']);
